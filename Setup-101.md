@@ -16,11 +16,11 @@ create table `role` (
 );
 
 create table `users_roles` (
-    `user_id` int(11) not null,
-    `role_id` int(11) not null,
+    `user_id` int not null,
+    `role_id` int not null,
     key `user_fk_idx` (`user_id`),
     key `role_fk_idx` (`role_id`),
-    constraint `role_fk` foreign key (`role_id`) references `role` (`role_id`),
-    constraint `user_fk` foreign key (`user_id`) references `user` (`user_id`)
+    constraint `role_fk` foreign key (`role_id`) references `role` (`id`),
+    constraint `user_fk` foreign key (`user_id`) references `user` (`id`)
 );
 ```
