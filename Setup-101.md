@@ -24,3 +24,7 @@ create table `users_roles` (
     constraint `user_fk` foreign key (`user_id`) references `user` (`id`)
 );
 ```
+
+## Create User Accounts
+
+Run the unit tests, named `RoleRepositoryTest.java` and `UserRepositoryTest`.
