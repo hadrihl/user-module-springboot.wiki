@@ -27,4 +27,4 @@ create table `users_roles` (
 
 ## Create User Accounts
 
-Run the unit tests, named `RoleRepositoryTest.java` and `UserRepositoryTest`.
+Run the unit tests in `src/test/java` directory, named `RoleRepositoryTest.java` and `UserRepositoryTest`.
